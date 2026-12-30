@@ -1,14 +1,19 @@
 # slate-rules
 
-Rules and banners of the **Slate Folder Assistant**, a Chrome extension that helps teachers of the Department of CS & IT, University of Lahore, complete their Slate course folders.
+The rules, the official names and the notifications of the **[Slate Folder Assistant](https://github.com/MuhammadAhmadZia/slate-folder-assistant)**, a Chrome extension that helps the CS & IT faculty of the University of Lahore complete their Slate course folders.
 
-Every installed extension reads these files, so a change here reaches everyone at their next check.
+Anyone can read these files. Every installed extension follows them, so a change here reaches every teacher.
 
-- `needed-now.csv`: what teachers have to complete now, yes or no for each item
-- `rules.json`: the checking rules
-- `rules-test.json`: rules being tried out, used only when "Use the test rules" is ticked
-- `banners.json` and `images/`: the banners at the bottom of the extension
+| File | What it holds |
+|---|---|
+| [`slate-list.csv`](slate-list.csv) | Every file that belongs on Slate: is it needed now, and its official name |
+| [`notifications.csv`](notifications.csv) | Messages to teachers |
+| [`settings.json`](settings.json) | Latest version of the extension, and records on or off |
+| [`rules.json`](rules.json) | How files are recognised and checked |
+| [`banners.json`](banners.json), [`images`](images) | The banners at the bottom of the extension |
 
-Editing guide: [HOW-TO.md](HOW-TO.md)
+**To change something:** [HOW-TO.md](HOW-TO.md)
 
-Developed by [Muhammad Ahmad Zia](https://www.ahmadzia.com/). See also his [30+ free open-source AI tools](https://www.ahmadzia.com/tools/).
+The names follow the "Complete Guidelines & Nomenclature for Slate Theory & Lab Folders" of Fall 2026. Where the guidelines give no name (for example for a mid-term folder or a checked sample), a name in the same style is used.
+
+Developed by [Muhammad Ahmad Zia](https://www.ahmadzia.com/).
