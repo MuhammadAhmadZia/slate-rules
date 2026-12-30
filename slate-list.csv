@@ -1,0 +1,92 @@
+Needed now,Part,Section,Item,Official name,Also accepted,Week,Hidden from students,Code
+name,Lecture,Announcement and course folder,Theory folder,[Subject name]_Theory,Theory Folder_ [Subject name]|[Subject name]_ Theory Folder|[Subject name]_Theory_Slate_Folder,top,no,F_theory
+yes,Lecture,Announcement and course folder,"Teacher's name, office and email",,,top,no,T_teacher
+yes,Lecture,Announcement and course folder,Counselling hours and class schedule,,,top,no,T_counsel
+yes,Lecture,Announcement and course folder,Teaching area in-charge (TAI) or cluster head,,,top,no,T_tai
+yes,Lecture,Announcement and course folder,Batch coordinator,,,top,no,T_bc
+no,Lecture,Announcement and course folder,Assignment and quiz schedule,,,top,no,T_plan
+no,Lecture,Announcement and course folder,Grade evaluation criteria,,,top,no,T_grading
+yes,Lecture,Announcement and course folder,a. Objectives,a. Course Objectives_ [Subject name],,top,no,T_a
+yes,Lecture,Announcement and course folder,b. Learning outcomes,b. Course Learning Outcomes and mapping to Grading attributes_ [Subject name],b. Course Learning Outcomes and mapping to GA_ [Subject name]|b. Course Learning Outcomes_ [Subject name],top,no,T_b
+yes,Lecture,Announcement and course folder,c. Course contents,c. Course Contents_ [Subject name],,top,no,T_c
+yes,Lecture,Announcement and course folder,d. Course log,d. Course Log_ [Subject name],d. Weekly plan of contents of lectures delivered_ [Subject name]|d. Weekly plan_ [Subject name],top,no,T_d
+no,Lecture,Announcement and course folder,e. Attendance record,e. Attendance Record_ [Subject name],,top,no,T_e
+yes,Lecture,Announcement and course folder,f. Reference material,f. List of Reference Material_ [Subject name],f. List of Reference Material Reference Book link URLs_ [Subject name]|f. Reference Material_ [Subject name]|f. Reference Books_ [Subject name],top,no,T_f
+yes,Lecture,Announcement and course folder,g. Marks distribution,g. Marks distribution and Grading Model_ [Subject name],,top,no,T_g
+yes,Lecture,Announcement and course folder,h. Technology involved,h. Detail of technology involved_ [Subject name],h. Technology involved_ [Subject name],top,no,T_h
+yes,Lecture,Announcement and course folder,i. Design skills and techniques,i. Design skills and techniques practiced_ [Subject name],i. Design skills techniques practiced_ [Subject name],top,no,T_i
+no,Lecture,Announcement and course folder,j. Analysis of course effectiveness,j. Complete analysis of effectiveness of course and level of skills ensured in_ [Subject name],j. Complete analysis of effectiveness of course and level of skills ensured_ [Subject name]|j. Complete analysis of effectiveness of course and level of silks ensured in_ [Subject name]|j. Complete analysis of effectiveness of course_ [Subject name]|j. Analysis of effectiveness of course_ [Subject name],top,no,T_j
+no,Lecture,Announcement and course folder,OBE report,OBE Report_ [Subject name]_ Sec [Section]_ [Batch],,top,yes,T_obe
+yes,Lecture,Lecture material,Lecture material for every week,[Lecture date] Lecture Notes (Week-[Week]_[Subject name]),[Lecture date] Lecture Slides (Week-[Week]_[Subject name])|[Lecture date] Handouts (Week-[Week]_[Subject name]),own week,no,LEC
+yes,Lecture,Assignments,Assignment 1,[Assigned date]: Assignment _01(Theory)_[Subject name]_ Due on: [Due date],,week given,no,A1_q
+no,Lecture,Assignments,Assignment 1: solution,Solution of Assignment 01_ [Subject name]_ [Batch],,week given,no,A1_s
+yes,Lecture,Assignments,Assignment 1: marks,Result of Assignment_ 01_ [Subject name]_ [Batch],* Result|* Marks|* Marksheet,week given,yes,A1_m
+yes,Lecture,Assignments,Assignment 1: 3 checked samples,Graded sample of Assignment_ 01_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week given,yes,A1_g
+yes,Lecture,Assignments,Assignment 2,[Assigned date]: Assignment _02(Theory)_[Subject name]_ Due on: [Due date],,week given,no,A2_q
+no,Lecture,Assignments,Assignment 2: solution,Solution of Assignment 02_ [Subject name]_ [Batch],,week given,no,A2_s
+yes,Lecture,Assignments,Assignment 2: marks,Result of Assignment_ 02_ [Subject name]_ [Batch],* Result|* Marks|* Marksheet,week given,yes,A2_m
+yes,Lecture,Assignments,Assignment 2: 3 checked samples,Graded sample of Assignment_ 02_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week given,yes,A2_g
+yes,Lecture,Assignments,Assignment 3,[Assigned date]: Assignment _03(Theory)_[Subject name]_ Due on: [Due date],,week given,no,A3_q
+no,Lecture,Assignments,Assignment 3: solution,Solution of Assignment 03_ [Subject name]_ [Batch],,week given,no,A3_s
+yes,Lecture,Assignments,Assignment 3: marks,Result of Assignment_ 03_ [Subject name]_ [Batch],* Result|* Marks|* Marksheet,week given,yes,A3_m
+yes,Lecture,Assignments,Assignment 3: 3 checked samples,Graded sample of Assignment_ 03_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week given,yes,A3_g
+yes,Lecture,Assignments,Assignment 4,[Assigned date]: Assignment _04(Theory)_[Subject name]_ Due on: [Due date],[Assigned date]: Project_[Subject name]_ Due on: [Due date],week given,no,A4_q
+no,Lecture,Assignments,Assignment 4: solution,Solution of Assignment 04_ [Subject name]_ [Batch],,week given,no,A4_s
+yes,Lecture,Assignments,Assignment 4: marks,Result of Assignment_ 04_ [Subject name]_ [Batch],* Result|* Marks|* Marksheet,week given,yes,A4_m
+yes,Lecture,Assignments,Assignment 4: 3 checked samples,Graded sample of Assignment_ 04_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week given,yes,A4_g
+yes,Lecture,Quizzes,Quiz 1,[Held date]: Quiz_ 01(Theory) Held at [Time] (Time=[Minutes] Minutes),[Held date]: Quiz_ 01(Theory) Held at [Time]|[Held date]: Quiz_ 01(Theory) Held in class,week held,no,Q1_q
+yes,Lecture,Quizzes,Quiz 1: solution,Solution of Quiz_ 01_ [Subject name]_ [Batch],,week held,yes,Q1_s
+yes,Lecture,Quizzes,Quiz 1: marks,Result of Quiz_ 01_ [Subject name]_ [Batch],* Result|* Marks|* Marksheet,week held,yes,Q1_m
+yes,Lecture,Quizzes,Quiz 1: 3 checked samples,Graded sample of Quiz_ 01_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week held,yes,Q1_g
+yes,Lecture,Quizzes,Quiz 2,[Held date]: Quiz_ 02(Theory) Held at [Time] (Time=[Minutes] Minutes),[Held date]: Quiz_ 02(Theory) Held at [Time]|[Held date]: Quiz_ 02(Theory) Held in class,week held,no,Q2_q
+yes,Lecture,Quizzes,Quiz 2: solution,Solution of Quiz_ 02_ [Subject name]_ [Batch],,week held,yes,Q2_s
+yes,Lecture,Quizzes,Quiz 2: marks,Result of Quiz_ 02_ [Subject name]_ [Batch],* Result|* Marks|* Marksheet,week held,yes,Q2_m
+yes,Lecture,Quizzes,Quiz 2: 3 checked samples,Graded sample of Quiz_ 02_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week held,yes,Q2_g
+yes,Lecture,Quizzes,Quiz 3,[Held date]: Quiz_ 03(Theory) Held at [Time] (Time=[Minutes] Minutes),[Held date]: Quiz_ 03(Theory) Held at [Time]|[Held date]: Quiz_ 03(Theory) Held in class,week held,no,Q3_q
+yes,Lecture,Quizzes,Quiz 3: solution,Solution of Quiz_ 03_ [Subject name]_ [Batch],,week held,yes,Q3_s
+yes,Lecture,Quizzes,Quiz 3: marks,Result of Quiz_ 03_ [Subject name]_ [Batch],* Result|* Marks|* Marksheet,week held,yes,Q3_m
+yes,Lecture,Quizzes,Quiz 3: 3 checked samples,Graded sample of Quiz_ 03_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week held,yes,Q3_g
+yes,Lecture,Quizzes,Quiz 4,[Held date]: Quiz_ 04(Theory) Held at [Time] (Time=[Minutes] Minutes),[Held date]: Quiz_ 04(Theory) Held at [Time]|[Held date]: Quiz_ 04(Theory) Held in class,week held,no,Q4_q
+yes,Lecture,Quizzes,Quiz 4: solution,Solution of Quiz_ 04_ [Subject name]_ [Batch],,week held,yes,Q4_s
+yes,Lecture,Quizzes,Quiz 4: marks,Result of Quiz_ 04_ [Subject name]_ [Batch],* Result|* Marks|* Marksheet,week held,yes,Q4_m
+yes,Lecture,Quizzes,Quiz 4: 3 checked samples,Graded sample of Quiz_ 04_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week held,yes,Q4_g
+name,Lecture,Assignments,Folder for the solution and samples of an assignment,Assignment_ [Number]_ [Subject name] (Solution and Graded Samples),* Assignment_ [Number]|Solution of Assignment [Number]_ [Subject name]_ [Batch]|Result of Assignment_ [Number]_ [Subject name]_ [Batch]|Graded samples of Assignment_ [Number]_ [Subject name]_ [Batch],week given,yes,F_assignment
+name,Lecture,Assignments,Paper attached to an assignment (file),Copy of Assignment_ [Number]_ [Subject name]_ [Batch],,week given,no,F_assignment_paper
+name,Lab,Lab tasks,Paper attached to a lab task (file),Copy of Lab Task_ [Number]_ [Subject name]_ [Batch],,week given,no,F_lab_paper
+name,Lecture,Quizzes,Question paper of a quiz (file),Copy of Quiz_ [Number]_ [Subject name]_ [Batch],* Question|* Quiz_ [Number],week held,yes,F_quiz_paper
+name,Lecture,Quizzes,Folder of a quiz held in class,[Held date]: Quiz_ [Number](Theory) Held at [Time] (Time=[Minutes] Minutes),[Held date]: Quiz_ [Number](Theory) Held in class|* Quiz_ [Number]|Solution of Quiz_ [Number]_ [Subject name]_ [Batch]|Result of Quiz_ [Number]_ [Subject name]_ [Batch]|Graded samples of Quiz_ [Number]_ [Subject name]_ [Batch]|Copy of Quiz_ [Number]_ [Subject name]_ [Batch],week held,yes,F_quiz
+name,Lecture,Exams and results,Mid-term folder,Mid-term exam_ [Subject name]_ [Batch],Copy of Mid-term paper_ [Subject name]_ [Batch]|Solution of Mid-term paper_ [Subject name]_ [Batch]|Graded samples of Mid-term exam_ [Subject name]_ [Batch]|* Mid-term exam|* Mid-term paper,9,yes,F_mid
+yes,Lecture,Exams and results,Mid-term question paper,Copy of Mid-term paper_ [Subject name]_ [Batch],,9,yes,MID_p
+yes,Lecture,Exams and results,Mid-term solution,Solution of Mid-term paper_ [Subject name]_ [Batch],,9,yes,MID_s
+yes,Lecture,Exams and results,Mid-term: 3 checked samples,Graded sample of Mid-term paper_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],9,yes,MID_g
+name,Lecture,Exams and results,Final term folder,Final-term exam_ [Subject name]_ [Batch],Copy of Final-term paper_ [Subject name]_ [Batch]|Solution of Final-term paper_ [Subject name]_ [Batch]|Graded samples of Final-term exam_ [Subject name]_ [Batch]|* Final-term exam|* Final-term paper,17,yes,F_final
+no,Lecture,Exams and results,Final term question paper,Copy of Final-term paper_ [Subject name]_ [Batch],,17,yes,FIN_p
+no,Lecture,Exams and results,Final term solution,Solution of Final-term paper_ [Subject name]_ [Batch],,17,yes,FIN_s
+no,Lecture,Exams and results,Final term: 3 checked samples,Graded sample of Final-term paper_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],17,yes,FIN_g
+no,Lecture,Exams and results,SAP result,Final SAP result_ [Subject name] _Sec [Section]_ [Batch],,last,yes,SAP
+no,Lecture,Exams and results,Detailed Excel result,Detailed excel Result _[Subject name]_ Sec [Section]_ [Batch],,last,yes,XLS
+no,Lecture,Exams and results,Outcomes assessment,Outcome assessment _[Subject name] _Sec [Section] _ [Batch],,last,yes,OUT
+yes,Lecture,File names,Names follow the nomenclature,,,,no,T_nom
+name,Lab,Announcement and course folder,Lab folder,[Subject name]_Lab,Lab Folder_ [Subject name]|[Subject name]_ Lab Folder,top,no,F_lab
+yes,Lab,Announcement and course folder,"Lab teacher's name, office and email",,,top,no,L_teacher
+yes,Lab,Announcement and course folder,Lab counselling hours and schedule,,,top,no,L_counsel
+yes,Lab,Announcement and course folder,Teaching area in-charge (TAI) or cluster head,,,top,no,L_tai
+yes,Lab,Announcement and course folder,Batch coordinator,,,top,no,L_bc
+yes,Lab,Announcement and course folder,a. Lab objectives,a. Lab Objectives_ [Subject name],,top,no,L_a
+yes,Lab,Announcement and course folder,b. Lab learning outcomes,b. Lab Learning Outcomes and Mapping to Grading attributes_ [Subject name],b. Lab Learning Outcomes and Mapping to GA_ [Subject name]|b. Lab Learning Outcomes_ [Subject name],top,no,L_b
+yes,Lab,Announcement and course folder,c. Lab contents,c. Lab Contents_ [Subject name],,top,no,L_c
+yes,Lab,Announcement and course folder,d. Lab log,d. Lab Log_ [Subject name],d. Weekly plan of contents of lab lectures delivered_ [Subject name]|d. Lab weekly plan_ [Subject name],top,no,L_d
+no,Lab,Announcement and course folder,e. Lab attendance record,e. Lab Attendance Record_ [Subject name],,top,no,L_e
+yes,Lab,Announcement and course folder,f. Lab manual,f. Lab manual_ [Subject name],f. Copy of laboratory handouts given to students_ [Subject name],top,no,L_f
+yes,Lab,Announcement and course folder,g. Lab reference material,g. List of Reference Material_ [Subject name]_Lab,g. List of Reference Material sources_ [Subject name]_Lab|g. List of Reference Material_ [Subject name]|g. Lab Reference Material_ [Subject name]|g. Lab Reference Books_ [Subject name],top,no,L_g
+yes,Lab,Announcement and course folder,h. Lab technology involved,h. Detail of technology involved_ [Subject name]_Lab,h. Detail of technology involved_ [Subject name]|h. Detail of Lab technology involved_ [Subject name]|h. Lab technology involved_ [Subject name],top,no,L_h
+yes,Lab,Announcement and course folder,i. Lab design skills and techniques,i. Design skills and techniques practiced_ [Subject name]_Lab,i. Design skills and techniques practiced_ [Subject name]|i. Lab Design skills and techniques practiced_ [Subject name]|i. Design skills techniques practiced_ [Subject name]_Lab,top,no,L_i
+no,Lab,Announcement and course folder,j. Analysis of lab effectiveness,j. Complete analysis of effectiveness of lab and level of skills ensured in_ [Subject name]_Lab,j. Complete analysis of effectiveness of lab and level of skills ensured_ [Subject name]|j. Complete analysis of effectiveness of lab and level of skills ensured in_ [Subject name]|j. Complete analysis of effectiveness of lab and level of silks ensured in_ [Subject name]|j. Complete analysis of effectiveness of lab_ [Subject name]|j. Analysis of effectiveness of lab_ [Subject name],top,no,L_j
+no,Lab,Announcement and course folder,Lab: OBE report,OBE Report (Lab)_ [Subject name]_ Sec [Section]_ [Batch],,top,yes,L_obe
+yes,Lab,Lab tasks,Lab task before the mid-term,[Assigned date]: Lab Task _[Number](Lab)_[Subject name]_ Due on: [Due date],[Assigned date]: Assignment _[Number](Lab)_[Subject name]_ Due on: [Due date]|[Assigned date]: Lab Task (Lab)_[Subject name]_ Due on: [Due date]|[Assigned date]: Lab Project_[Subject name]_ Due on: [Due date],week given,no,LT1_q
+no,Lab,Lab tasks,Solution of the lab task before the mid-term,Solution of Lab Task [Number]_ [Subject name]_ [Batch],Solution of Assignment [Number] (Lab)_ [Subject name]_ [Batch],week given,yes,LT1_s
+yes,Lab,Lab tasks,Lab task after the mid-term,[Assigned date]: Lab Task _[Number](Lab)_[Subject name]_ Due on: [Due date],[Assigned date]: Assignment _[Number](Lab)_[Subject name]_ Due on: [Due date]|[Assigned date]: Lab Task (Lab)_[Subject name]_ Due on: [Due date]|[Assigned date]: Lab Project_[Subject name]_ Due on: [Due date],week given,no,LT2_q
+no,Lab,Lab tasks,Solution of the lab task after the mid-term,Solution of Lab Task [Number]_ [Subject name]_ [Batch],Solution of Assignment [Number] (Lab)_ [Subject name]_ [Batch],week given,yes,LT2_s
+no,Lab,Lab tasks,Lab: 3 checked samples,Graded sample of Lab Task_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],week given,yes,L_samples
+no,Lab,Exams and results,Complete lab result,Complete result of the lab_ [Subject name]_ Sec [Section]_ [Batch],,last,yes,L_result
+yes,Lab,File names,Names follow the nomenclature,,,,no,L_nom

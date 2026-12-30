@@ -1,7 +1,7 @@
 {
-  "format": 6,
-  "version": "2026-12-31.1",
-  "about": "Checking rules of the Slate Folder Assistant, Department of CS & IT. Every teacher's extension reads this file. Never write keys, passwords or people's names here. HOW-TO.md explains every part.",
+  "format": 7,
+  "version": "2026-12-31.2",
+  "about": "Checking rules of the Slate Folder Assistant, Department of CS & IT. The names and what is needed are in slate-list.csv. Never write keys, passwords or people's names here. HOW-TO.md explains every part.",
   "notice": "",
   "semester": {
     "name": "Fall 2026",
@@ -31,7 +31,8 @@
     "open_files": true,
     "largest_file_mb": 40,
     "log_days_behind_theory": 14,
-    "log_days_behind_lab": 21
+    "log_days_behind_lab": 21,
+    "correct_names_percent": 100
   },
   "also_accept": {
     "samples": [],
@@ -282,68 +283,23 @@
     "file_j_lab": {
       "title": "j. Analysis of lab effectiveness",
       "fix": "Upload the analysis of lab effectiveness."
+    },
+    "plan": {
+      "title": "Assignment and quiz schedule",
+      "fix": "Write the dates of the assignments and quizzes in the announcement area."
+    },
+    "grading": {
+      "title": "Grade evaluation criteria",
+      "fix": "Write how the marks are divided (quizzes, assignments, mid-term, final) in the announcement area."
+    },
+    "lab_samples": {
+      "title": "Lab: 3 checked samples",
+      "fix": "Upload the best, average and worst checked lab work."
+    },
+    "lab_result": {
+      "title": "Complete lab result",
+      "fix": "Upload the complete result of the lab."
     }
-  },
-  "names": {
-    "assignment": "{given}: Assignment _{nn}({part})_{Course}_ Due on: {due}",
-    "lecture": "[{date} ]Lecture Notes (Week-{ww}_{Course})",
-    "quiz_paper": "Copy of Quiz_ {nn}_ {Course}_ {sem}",
-    "quiz_solution": "Solution of Quiz_ {nn}_ {Course}_ {sem}",
-    "quiz_best": "Graded Quiz_{nn}_Best_{Course}_{sem}",
-    "quiz_average": "Graded Quiz_{nn}_Average_{Course}_{sem}",
-    "quiz_worst": "Graded Quiz_{nn}_Worst_{Course}_{sem}",
-    "quiz_samples": "Graded samples (Best, Average, Worst)_Quiz_{nn}_{Course}_{sem}",
-    "quiz_marks": "Result of Quiz_ {nn}_ {Course}_ {sem}",
-    "assignment_paper": "Copy of Assignment_ {nn}_ {Course}_ {sem}",
-    "assignment_solution": "Solution of Assignment_ {nn}_ {Course}_ {sem}",
-    "assignment_best": "Graded Assignment_{nn}_Best_{Course}_{sem}",
-    "assignment_average": "Graded Assignment_{nn}_Average_{Course}_{sem}",
-    "assignment_worst": "Graded Assignment_{nn}_Worst_{Course}_{sem}",
-    "assignment_samples": "Graded samples (Best, Average, Worst)_Assignment_{nn}_{Course}_{sem}",
-    "assignment_marks": "Result of Assignment_ {nn}_ {Course}_ {sem}",
-    "mid_paper": "Copy of Mid-term paper_ {Course}_ {sem}",
-    "mid_solution": "Solution of Mid-term paper_ {Course}_ {sem}",
-    "mid_best": "Graded Mid-term_Best_{Course}_{sem}",
-    "mid_average": "Graded Mid-term_Average_{Course}_{sem}",
-    "mid_worst": "Graded Mid-term_Worst_{Course}_{sem}",
-    "mid_samples": "Graded samples (Best, Average, Worst)_Mid-term_{Course}_{sem}",
-    "mid_marks": "Result of Mid-term paper_ {Course}_ {sem}",
-    "file_a_theory": "a. Course Objectives",
-    "file_b_theory": "b. Course Learning Outcomes",
-    "file_c_theory": "c. Course Contents",
-    "file_d_theory": "d. Course Log - {Course} - {section}",
-    "file_e_theory": "e. Attendance Record - {Course} - {section}",
-    "file_f_theory": "f. Reference Books and Material",
-    "file_g_theory": "g. Marks Distribution and Grading Model",
-    "file_h_theory": "h. Details of Technology Involved",
-    "file_i_theory": "i. Design Skills and Techniques Practiced",
-    "file_j_theory": "j. Analysis of Effectiveness of Course",
-    "file_a_lab": "a. Lab Objectives",
-    "file_b_lab": "b. Lab Learning Outcomes",
-    "file_c_lab": "c. Lab Contents",
-    "file_d_lab": "d. Lab Log - {Course} - {section}",
-    "file_e_lab": "e. Lab Attendance Record - {Course} - {section}",
-    "file_f_lab": "f. Lab Manual",
-    "file_g_lab": "g. Lab Reference Books and Material",
-    "file_h_lab": "h. Details of Lab Technology Involved",
-    "file_i_lab": "i. Lab Design Skills and Techniques Practiced",
-    "file_j_lab": "j. Analysis of Effectiveness of Lab",
-    "lab_task": "{given}: Lab Task _{nn}(Lab)_{Course}_ Due on: {due}",
-    "quiz_folder": "[{date}: ]Quiz_ {nn}({part})[ Held at {time}][ (Time={min} Minutes)]",
-    "mid_folder": "Mid-Term Examination (Paper, Solution & Graded Samples)",
-    "final_folder": "Final-Term Examination (Paper, Solution & Graded Samples)",
-    "assignment_folder": "Assignment_ {nn}_ {Course} (Solution & Graded Samples)",
-    "final_paper": "Copy of Final-term paper_ {Course}_ {sem}",
-    "final_solution": "Solution of Final-term paper_ {Course}_ {sem}",
-    "final_best": "Graded Final-term_Best_{Course}_{sem}",
-    "final_average": "Graded Final-term_Average_{Course}_{sem}",
-    "final_worst": "Graded Final-term_Worst_{Course}_{sem}",
-    "final_samples": "Graded samples (Best, Average, Worst)_Final-term_{Course}_{sem}",
-    "final_marks": "Final SAP result_ {Course}_ Sec {section}_ {sem}",
-    "excel_result": "Detailed Excel Result_ {Course}_ Sec {section}_ {sem}",
-    "outcomes_assessment": "Outcome assessment_ {Course}_ Sec {section}_ {sem}",
-    "obe_report": "OBE Report ({part})_ {Course}_ Sec {section}_ {sem}",
-    "lab_solution": "Solution of Lab Task_ {nn}(Lab)_ {Course}_ {sem}"
   },
   "course_names": [
     "Advance Database Management Systems",
