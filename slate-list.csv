@@ -54,12 +54,15 @@ name,Lecture,Assignments,Folder for the solution and samples of an assignment,As
 name,Lecture,Assignments,Paper attached to an assignment (file),Copy of Assignment_ [Number]_ [Subject name]_ [Batch],,week given,no,F_assignment_paper
 name,Lab,Lab tasks,Paper attached to a lab task (file),Copy of Lab Task_ [Number]_ [Subject name]_ [Batch],,week given,no,F_lab_paper
 name,Lecture,Quizzes,Question paper of a quiz (file),Copy of Quiz_ [Number]_ [Subject name]_ [Batch],* Question|* Quiz_ [Number],week held,yes,F_quiz_paper
+name,Lecture,Quizzes,Question paper and solution of a quiz in one file,Question paper and Solution of Quiz_ [Number]_ [Subject name]_ [Batch],* Question paper and Solution|* with Solution,week held,yes,F_quiz_both
 name,Lecture,Quizzes,Folder of a quiz held in class,[Held date]: Quiz_ [Number](Theory) Held at [Time] (Time=[Minutes] Minutes),[Held date]: Quiz_ [Number](Theory) Held in class|* Quiz_ [Number]|Solution of Quiz_ [Number]_ [Subject name]_ [Batch]|Result of Quiz_ [Number]_ [Subject name]_ [Batch]|Graded samples of Quiz_ [Number]_ [Subject name]_ [Batch]|Copy of Quiz_ [Number]_ [Subject name]_ [Batch],week held,yes,F_quiz
 name,Lecture,Exams and results,Mid-term folder,Mid-term exam_ [Subject name]_ [Batch],Copy of Mid-term paper_ [Subject name]_ [Batch]|Solution of Mid-term paper_ [Subject name]_ [Batch]|Graded samples of Mid-term exam_ [Subject name]_ [Batch]|* Mid-term exam|* Mid-term paper,9,yes,F_mid
+name,Lecture,Exams and results,Mid-term question paper and solution in one file,Question paper and Solution of Mid-term paper_ [Subject name]_ [Batch],* Question paper and Solution|* with Solution,9,yes,F_mid_both
 yes,Lecture,Exams and results,Mid-term question paper,Copy of Mid-term paper_ [Subject name]_ [Batch],,9,yes,MID_p
 yes,Lecture,Exams and results,Mid-term solution,Solution of Mid-term paper_ [Subject name]_ [Batch],,9,yes,MID_s
 yes,Lecture,Exams and results,Mid-term: 3 checked samples,Graded sample of Mid-term paper_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],9,yes,MID_g
 name,Lecture,Exams and results,Final term folder,Final-term exam_ [Subject name]_ [Batch],Copy of Final-term paper_ [Subject name]_ [Batch]|Solution of Final-term paper_ [Subject name]_ [Batch]|Graded samples of Final-term exam_ [Subject name]_ [Batch]|* Final-term exam|* Final-term paper,17,yes,F_final
+name,Lecture,Exams and results,Final term question paper and solution in one file,Question paper and Solution of Final-term paper_ [Subject name]_ [Batch],* Question paper and Solution|* with Solution,17,yes,F_final_both
 no,Lecture,Exams and results,Final term question paper,Copy of Final-term paper_ [Subject name]_ [Batch],,17,yes,FIN_p
 no,Lecture,Exams and results,Final term solution,Solution of Final-term paper_ [Subject name]_ [Batch],,17,yes,FIN_s
 no,Lecture,Exams and results,Final term: 3 checked samples,Graded sample of Final-term paper_ [Best / Average / Worst]_ [Subject name]_ [Batch],* [Best / Average / Worst],17,yes,FIN_g

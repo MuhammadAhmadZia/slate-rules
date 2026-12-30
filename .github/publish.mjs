@@ -24,7 +24,7 @@ function table(file, need) {
 const own = ['teacher', 'counsel', 'tai', 'bc', 'obe', 'nom', ...'abcdefghij'], four = [1, 2, 3, 4], letters = [...'abcdefghij'];
 const ITEMS = [...own.flatMap((x) => ['T_' + x, 'L_' + x]), 'T_plan', 'T_grading', 'L_samples', 'L_result', ...four.flatMap((n) => ['q', 's', 'm', 'g'].flatMap((x) => ['A' + n + '_' + x, 'Q' + n + '_' + x])),
   'LEC', 'MID_p', 'MID_s', 'MID_g', 'FIN_p', 'FIN_s', 'FIN_g', 'SAP', 'XLS', 'OUT', 'LT1_q', 'LT1_s', 'LT2_q', 'LT2_s'];
-const NAMES = ['F_theory', 'F_lab', 'F_assignment', 'F_assignment_paper', 'F_lab_paper', 'F_quiz', 'F_quiz_paper', 'F_mid', 'F_final'];
+const NAMES = ['F_theory', 'F_lab', 'F_assignment', 'F_assignment_paper', 'F_lab_paper', 'F_quiz', 'F_quiz_paper', 'F_quiz_both', 'F_mid', 'F_mid_both', 'F_final', 'F_final_both'];
 const WORDS = ['Subject name', 'Batch', 'Section', 'Assigned date', 'Due date', 'Held date', 'Lecture date', 'Time', 'Minutes', 'Number', 'Week', 'Best / Average / Worst'];
 const noName = /^[TL]_(teacher|counsel|tai|bc|nom|plan|grading)$/;
 
