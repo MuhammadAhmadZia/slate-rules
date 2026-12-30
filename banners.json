@@ -1,0 +1,164 @@
+{
+  "format": 1,
+  "version": "2026-12-30.2",
+  "about": "Banners at the bottom of the Slate Folder Assistant. HOW-TO.md explains every part.",
+  "banners": [
+    {
+      "name": "website",
+      "theme": "cream",
+      "picture": "leaf.svg",
+      "small": "Built by Muhammad Ahmad Zia",
+      "title": "AI that costs less, stays safe and uses less energy",
+      "text": "Consulting, free tools and green AI research, from the developer of this assistant.",
+      "button": "Visit ahmadzia.com",
+      "link": "https://www.ahmadzia.com/?utm_source=slate-assistant&utm_medium=extension&utm_campaign=website",
+      "pick_one_of": [],
+      "big": ""
+    },
+    {
+      "name": "tools",
+      "theme": "dark",
+      "picture": "",
+      "big": "30+",
+      "small": "Free and open source",
+      "title": "Free AI tools you can use today",
+      "text": "For AI cost, security, energy and research. One command, no signup.",
+      "button": "Browse the tools",
+      "link": "https://www.ahmadzia.com/tools/?utm_source=slate-assistant&utm_medium=extension&utm_campaign=tools",
+      "pick_one_of": []
+    },
+    {
+      "name": "star-a-repo",
+      "theme": "mint",
+      "picture": "star.svg",
+      "small": "Open source on GitHub",
+      "title": "{name}",
+      "text": "{about}",
+      "button": "★ Star it on GitHub",
+      "link": "https://github.com/MuhammadAhmadZia/{name}",
+      "pick_one_of": [
+        {
+          "name": "llm-cost-shield",
+          "about": "Stops surprise AI bills with per-user budgets, caching and cheaper models."
+        },
+        {
+          "name": "right-size-model",
+          "about": "Finds the cheapest AI model that is good enough for each task."
+        },
+        {
+          "name": "green-batch-ai",
+          "about": "Runs bulk AI jobs at a discount and on cleaner power."
+        },
+        {
+          "name": "parallel-inference-tuner",
+          "about": "Finds the fastest threads, workers and batch size for serving a model."
+        },
+        {
+          "name": "shopbot-shield",
+          "about": "Protects store chatbots from prompt injection."
+        },
+        {
+          "name": "model-file-guard",
+          "about": "Scans pickle, PyTorch and joblib files for hidden code before you load them."
+        },
+        {
+          "name": "llm-store-review",
+          "about": "Security review of AI chatbots and agents, mapped to the OWASP LLM Top 10."
+        },
+        {
+          "name": "rag-content-guard",
+          "about": "Finds hidden instructions in documents before they reach your RAG index."
+        },
+        {
+          "name": "storeguard",
+          "about": "Free security scanner for AI-built online stores."
+        },
+        {
+          "name": "payguard-check",
+          "about": "Finds payment mistakes that let people order for free."
+        },
+        {
+          "name": "store-bot-accuracy-test",
+          "about": "Tests whether a store chatbot tells customers the truth."
+        },
+        {
+          "name": "ai-disclosure-check",
+          "about": "Checks that AI use is disclosed, as EU AI Act Article 50 asks."
+        },
+        {
+          "name": "ai-privacy-check",
+          "about": "Shows where customer data goes when a store uses AI."
+        },
+        {
+          "name": "agent-traffic-gate",
+          "about": "Lets verified AI shopping agents in and keeps fake bots out."
+        },
+        {
+          "name": "tabular-model-robustness",
+          "about": "Tests how cheaply an attacker can fool a fraud or bot model."
+        },
+        {
+          "name": "ai-ready-audit",
+          "about": "Checks whether ChatGPT, Claude and Google AI can find and cite your site."
+        },
+        {
+          "name": "ai-traffic-insights",
+          "about": "Shows what AI assistants do on your site, from your server logs."
+        },
+        {
+          "name": "agentic-commerce-readiness",
+          "about": "Checks whether a store is ready for AI shopping agents."
+        },
+        {
+          "name": "webmcp-store-tools",
+          "about": "WebMCP tools for WooCommerce and headless stores."
+        },
+        {
+          "name": "astro-ai-ready",
+          "about": "Creates llms.txt files for Astro sites on every build."
+        },
+        {
+          "name": "astro-seo-check",
+          "about": "SEO checks for Astro and static sites at build time."
+        },
+        {
+          "name": "storefront-vitals",
+          "about": "Tracks Core Web Vitals of an online store by page type."
+        },
+        {
+          "name": "dpp-readiness",
+          "about": "Checks readiness for EU digital product passports."
+        },
+        {
+          "name": "green-claims-check",
+          "about": "Finds greenwashing risks in product pages."
+        },
+        {
+          "name": "returns-reducer",
+          "about": "Finds why products come back and what to fix first."
+        },
+        {
+          "name": "ai-carbon-report",
+          "about": "Turns AI usage logs into energy, carbon and water reports."
+        },
+        {
+          "name": "green-site-audit",
+          "about": "Measures the carbon footprint of a web page."
+        },
+        {
+          "name": "sdg-alignment",
+          "about": "Maps papers, grants and products to UN SDG targets."
+        },
+        {
+          "name": "greeninfer",
+          "about": "Measures time, energy, CO2 and cost of every prediction for tree models."
+        },
+        {
+          "name": "green-ai-research-kit",
+          "about": "Helps you design, run and report green AI experiments."
+        }
+      ],
+      "big": ""
+    }
+  ]
+}

@@ -1,0 +1,490 @@
+{
+  "format": 6,
+  "version": "2026-12-31.1",
+  "about": "Checking rules of the Slate Folder Assistant, Department of CS & IT. Every teacher's extension reads this file. Never write keys, passwords or people's names here. HOW-TO.md explains every part.",
+  "notice": "",
+  "semester": {
+    "name": "Fall 2026",
+    "first_day": "2026-08-25",
+    "mid_term_section": 9,
+    "last_week_section": 15,
+    "empty_weeks_accepted": 1,
+    "teaching_days": 112
+  },
+  "obe": {
+    "programs": [
+      "BSCS",
+      "BSCBS"
+    ],
+    "semesters": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "settings": {
+    "marked_online_percent": 90,
+    "marked_in_class_percent": 50,
+    "clear_names_percent": 60,
+    "lab_task_solutions": true,
+    "open_files": true,
+    "largest_file_mb": 40,
+    "log_days_behind_theory": 14,
+    "log_days_behind_lab": 21
+  },
+  "also_accept": {
+    "samples": [],
+    "marks": [],
+    "solution": [],
+    "question_and_answer_in_one": [],
+    "not_lecture_material": [],
+    "past_papers": [],
+    "weekly_plan": [],
+    "course_outline": [],
+    "held_in_class": [],
+    "teacher_details": [],
+    "counselling": [],
+    "class_schedule": [],
+    "teaching_area_incharge": [],
+    "batch_coordinator": [],
+    "obe_report": [],
+    "mid_term": [],
+    "final_term": [],
+    "sap_result": [],
+    "excel_result": [],
+    "outcomes_assessment": [],
+    "lab_work": [],
+    "not_lab_work": [],
+    "best": [],
+    "average": [],
+    "worst": [],
+    "file_a_theory": [],
+    "file_a_lab": [],
+    "file_b_theory": [],
+    "file_b_lab": [],
+    "file_c_theory": [],
+    "file_c_lab": [],
+    "file_d_theory": [],
+    "file_d_lab": [],
+    "file_e_theory": [],
+    "file_e_lab": [],
+    "file_f_theory": [],
+    "file_f_lab": [],
+    "file_g_theory": [],
+    "file_g_lab": [],
+    "file_h_theory": [],
+    "file_h_lab": [],
+    "file_i_theory": [],
+    "file_i_lab": [],
+    "file_j_theory": [],
+    "file_j_lab": []
+  },
+  "spelling": {},
+  "sections": {
+    "announcement": "Announcement and course folder",
+    "assignments": "Assignments",
+    "lab_tasks": "Lab tasks",
+    "quizzes": "Quizzes",
+    "lectures": "Lecture material",
+    "exams": "Exams and results",
+    "names": "File names"
+  },
+  "items": {
+    "teacher": {
+      "title": "Teacher's name, email and office",
+      "fix": "Write your name, email and office in the announcement area."
+    },
+    "counsel": {
+      "title": "Counselling hours and class schedule",
+      "fix": "Write both your counselling hours and your class days and times in the announcement area."
+    },
+    "tai": {
+      "title": "Teaching area in-charge (TAI)",
+      "fix": "Write the name and email of the teaching area in-charge or cluster head in the announcement area."
+    },
+    "bc": {
+      "title": "Batch coordinator",
+      "fix": "Write the name and email of the batch coordinator or batch advisor in the announcement area."
+    },
+    "obe": {
+      "title": "OBE report",
+      "fix": "Upload the OBE report in a file or folder with OBE in its name."
+    },
+    "assignment_given": {
+      "title": "Assignment {n}",
+      "fix": "Add the assignment on Slate. If students submit it online, mark every submission."
+    },
+    "assignment_solution": {
+      "title": "Assignment {n}: solution",
+      "fix": "Upload the solution, with the assignment number and the word Solution in its name."
+    },
+    "assignment_marks": {
+      "title": "Assignment {n}: marks",
+      "fix": "Enter the marks on Slate for every student, or upload the marks file."
+    },
+    "assignment_samples": {
+      "title": "Assignment {n}: 3 checked samples",
+      "fix": "Upload the best, average and worst checked copies."
+    },
+    "quiz_given": {
+      "title": "Quiz {n}",
+      "fix": "For a quiz held in class, upload the question paper. For an online quiz, make sure it is marked."
+    },
+    "quiz_solution": {
+      "title": "Quiz {n}: solution",
+      "fix": "Upload the solution, with the quiz number and the word Solution in its name."
+    },
+    "quiz_marks": {
+      "title": "Quiz {n}: marks",
+      "fix": "Enter the marks on Slate for every student, or upload the marks file."
+    },
+    "quiz_samples": {
+      "title": "Quiz {n}: 3 checked samples",
+      "fix": "Upload the best, average and worst checked copies."
+    },
+    "lab_before_task": {
+      "title": "Lab task before the mid-term",
+      "fix": "Add at least one lab task, assignment or evaluation in a week before the mid-term."
+    },
+    "lab_before_solution": {
+      "title": "Solution of the lab task before the mid-term",
+      "fix": "Upload the solution of that lab task."
+    },
+    "lab_after_task": {
+      "title": "Lab task after the mid-term",
+      "fix": "Add at least one lab task, assignment or evaluation in a week after the mid-term."
+    },
+    "lab_after_solution": {
+      "title": "Solution of the lab task after the mid-term",
+      "fix": "Upload the solution of that lab task."
+    },
+    "lectures": {
+      "title": "Lecture material for every week",
+      "fix": "Upload lecture notes, slides or a link in each empty week."
+    },
+    "mid_paper": {
+      "title": "Mid-term question paper",
+      "fix": "Upload the question paper in the mid-term folder and keep it hidden from students."
+    },
+    "mid_solution": {
+      "title": "Mid-term solution",
+      "fix": "Upload the solution in the mid-term folder and keep it hidden from students."
+    },
+    "mid_samples": {
+      "title": "Mid-term: 3 checked samples",
+      "fix": "Upload the best, average and worst checked papers with all their pages. Keep them hidden from students."
+    },
+    "final_paper": {
+      "title": "Final term question paper",
+      "fix": "Upload the question paper in the final term folder and keep it hidden from students."
+    },
+    "final_solution": {
+      "title": "Final term solution",
+      "fix": "Upload the solution in the final term folder and keep it hidden from students."
+    },
+    "final_samples": {
+      "title": "Final term: 3 checked samples",
+      "fix": "Upload the best, average and worst checked papers with all their pages. Keep them hidden from students."
+    },
+    "sap": {
+      "title": "SAP result",
+      "fix": "Upload the SAP result."
+    },
+    "excel": {
+      "title": "Detailed Excel result",
+      "fix": "Upload the detailed result as an Excel file."
+    },
+    "outcomes": {
+      "title": "Outcomes assessment",
+      "fix": "Upload the outcomes assessment."
+    },
+    "names": {
+      "title": "Clear file names",
+      "fix": "Rename the items listed here. Assignments and quizzes need a number and a date, lectures need a week number or a date."
+    },
+    "file_a_theory": {
+      "title": "a. Objectives",
+      "fix": "Upload the course objectives in the theory folder."
+    },
+    "file_a_lab": {
+      "title": "a. Lab objectives",
+      "fix": "Upload the lab objectives in the lab folder."
+    },
+    "file_b_theory": {
+      "title": "b. Learning outcomes",
+      "fix": "Upload the course learning outcomes (CLOs) in the theory folder."
+    },
+    "file_b_lab": {
+      "title": "b. Lab learning outcomes",
+      "fix": "Upload the lab learning outcomes in the lab folder."
+    },
+    "file_c_theory": {
+      "title": "c. Course contents",
+      "fix": "Upload the course contents or outline in the theory folder."
+    },
+    "file_c_lab": {
+      "title": "c. Lab contents",
+      "fix": "Upload the lab contents or outline in the lab folder."
+    },
+    "file_d_theory": {
+      "title": "d. Course log",
+      "fix": "Upload the course log. A weekly plan with the topics of each week also counts."
+    },
+    "file_d_lab": {
+      "title": "d. Lab log",
+      "fix": "Upload the lab log. A weekly lab plan with the topics of each week also counts."
+    },
+    "file_e_theory": {
+      "title": "e. Attendance record",
+      "fix": "Upload the attendance record in the theory folder."
+    },
+    "file_e_lab": {
+      "title": "e. Lab attendance record",
+      "fix": "Upload the lab attendance record in the lab folder."
+    },
+    "file_f_theory": {
+      "title": "f. Reference material",
+      "fix": "Upload the reference books or reading list in the theory folder."
+    },
+    "file_f_lab": {
+      "title": "f. Lab manual",
+      "fix": "Upload the lab manual in the lab folder."
+    },
+    "file_g_theory": {
+      "title": "g. Marks distribution",
+      "fix": "Upload the marks distribution and grading model in the theory folder."
+    },
+    "file_g_lab": {
+      "title": "g. Lab reference material",
+      "fix": "Upload the lab reference material in the lab folder."
+    },
+    "file_h_theory": {
+      "title": "h. Technology involved",
+      "fix": "Upload the details of the technology and tools used in the course."
+    },
+    "file_h_lab": {
+      "title": "h. Lab technology involved",
+      "fix": "Upload the details of the technology and tools used in the lab."
+    },
+    "file_i_theory": {
+      "title": "i. Design skills and techniques",
+      "fix": "Upload the design skills and techniques practised in the course."
+    },
+    "file_i_lab": {
+      "title": "i. Lab design skills and techniques",
+      "fix": "Upload the design skills and techniques practised in the lab."
+    },
+    "file_j_theory": {
+      "title": "j. Analysis of course effectiveness",
+      "fix": "Upload the analysis of course effectiveness."
+    },
+    "file_j_lab": {
+      "title": "j. Analysis of lab effectiveness",
+      "fix": "Upload the analysis of lab effectiveness."
+    }
+  },
+  "names": {
+    "assignment": "{given}: Assignment _{nn}({part})_{Course}_ Due on: {due}",
+    "lecture": "[{date} ]Lecture Notes (Week-{ww}_{Course})",
+    "quiz_paper": "Copy of Quiz_ {nn}_ {Course}_ {sem}",
+    "quiz_solution": "Solution of Quiz_ {nn}_ {Course}_ {sem}",
+    "quiz_best": "Graded Quiz_{nn}_Best_{Course}_{sem}",
+    "quiz_average": "Graded Quiz_{nn}_Average_{Course}_{sem}",
+    "quiz_worst": "Graded Quiz_{nn}_Worst_{Course}_{sem}",
+    "quiz_samples": "Graded samples (Best, Average, Worst)_Quiz_{nn}_{Course}_{sem}",
+    "quiz_marks": "Result of Quiz_ {nn}_ {Course}_ {sem}",
+    "assignment_paper": "Copy of Assignment_ {nn}_ {Course}_ {sem}",
+    "assignment_solution": "Solution of Assignment_ {nn}_ {Course}_ {sem}",
+    "assignment_best": "Graded Assignment_{nn}_Best_{Course}_{sem}",
+    "assignment_average": "Graded Assignment_{nn}_Average_{Course}_{sem}",
+    "assignment_worst": "Graded Assignment_{nn}_Worst_{Course}_{sem}",
+    "assignment_samples": "Graded samples (Best, Average, Worst)_Assignment_{nn}_{Course}_{sem}",
+    "assignment_marks": "Result of Assignment_ {nn}_ {Course}_ {sem}",
+    "mid_paper": "Copy of Mid-term paper_ {Course}_ {sem}",
+    "mid_solution": "Solution of Mid-term paper_ {Course}_ {sem}",
+    "mid_best": "Graded Mid-term_Best_{Course}_{sem}",
+    "mid_average": "Graded Mid-term_Average_{Course}_{sem}",
+    "mid_worst": "Graded Mid-term_Worst_{Course}_{sem}",
+    "mid_samples": "Graded samples (Best, Average, Worst)_Mid-term_{Course}_{sem}",
+    "mid_marks": "Result of Mid-term paper_ {Course}_ {sem}",
+    "file_a_theory": "a. Course Objectives",
+    "file_b_theory": "b. Course Learning Outcomes",
+    "file_c_theory": "c. Course Contents",
+    "file_d_theory": "d. Course Log - {Course} - {section}",
+    "file_e_theory": "e. Attendance Record - {Course} - {section}",
+    "file_f_theory": "f. Reference Books and Material",
+    "file_g_theory": "g. Marks Distribution and Grading Model",
+    "file_h_theory": "h. Details of Technology Involved",
+    "file_i_theory": "i. Design Skills and Techniques Practiced",
+    "file_j_theory": "j. Analysis of Effectiveness of Course",
+    "file_a_lab": "a. Lab Objectives",
+    "file_b_lab": "b. Lab Learning Outcomes",
+    "file_c_lab": "c. Lab Contents",
+    "file_d_lab": "d. Lab Log - {Course} - {section}",
+    "file_e_lab": "e. Lab Attendance Record - {Course} - {section}",
+    "file_f_lab": "f. Lab Manual",
+    "file_g_lab": "g. Lab Reference Books and Material",
+    "file_h_lab": "h. Details of Lab Technology Involved",
+    "file_i_lab": "i. Lab Design Skills and Techniques Practiced",
+    "file_j_lab": "j. Analysis of Effectiveness of Lab",
+    "lab_task": "{given}: Lab Task _{nn}(Lab)_{Course}_ Due on: {due}",
+    "quiz_folder": "[{date}: ]Quiz_ {nn}({part})[ Held at {time}][ (Time={min} Minutes)]",
+    "mid_folder": "Mid-Term Examination (Paper, Solution & Graded Samples)",
+    "final_folder": "Final-Term Examination (Paper, Solution & Graded Samples)",
+    "assignment_folder": "Assignment_ {nn}_ {Course} (Solution & Graded Samples)",
+    "final_paper": "Copy of Final-term paper_ {Course}_ {sem}",
+    "final_solution": "Solution of Final-term paper_ {Course}_ {sem}",
+    "final_best": "Graded Final-term_Best_{Course}_{sem}",
+    "final_average": "Graded Final-term_Average_{Course}_{sem}",
+    "final_worst": "Graded Final-term_Worst_{Course}_{sem}",
+    "final_samples": "Graded samples (Best, Average, Worst)_Final-term_{Course}_{sem}",
+    "final_marks": "Final SAP result_ {Course}_ Sec {section}_ {sem}",
+    "excel_result": "Detailed Excel Result_ {Course}_ Sec {section}_ {sem}",
+    "outcomes_assessment": "Outcome assessment_ {Course}_ Sec {section}_ {sem}",
+    "obe_report": "OBE Report ({part})_ {Course}_ Sec {section}_ {sem}",
+    "lab_solution": "Solution of Lab Task_ {nn}(Lab)_ {Course}_ {sem}"
+  },
+  "course_names": [
+    "Advance Database Management Systems",
+    "Advance Software Engineering",
+    "Advance Topics in Machine Learning",
+    "Advanced Artificial Intelligence",
+    "Advanced Human Computer Interaction",
+    "Analysis of Algorithms",
+    "Applications of ICT",
+    "Applications of ICT LAB",
+    "Applications of Information and Communication Technologies (ICT)",
+    "Applied Physics",
+    "Applied Physics and Electro- Mechanical Fundamentals",
+    "Applied Physics and Electro- Mechanical Fundamentals LAB",
+    "Artificial Intelligence",
+    "Artificial Neural Networks",
+    "Calculus and Analytical Geometry",
+    "Career Development Course",
+    "Civics and Community Engagement",
+    "Civil Engineering Materials",
+    "Civil Engineering Materials LAB",
+    "Communication and Presentation Skills",
+    "Compiler Construction",
+    "Computer Networks",
+    "Computer Organization and Assembly Language",
+    "Data Structures",
+    "Data Structures and Algorithms",
+    "Database Systems",
+    "Deep Learning",
+    "Design and Analysis of Algorithms",
+    "Differential Equations",
+    "Digital Logic Design",
+    "Digital Logic and Design",
+    "Discrete Structures",
+    "Distributed Database System",
+    "Engineering Drawing",
+    "Engineering Drawing LAB",
+    "Engineering Drawing and Graphic Communication",
+    "English Composition and Comprehension",
+    "Enterpreneurship",
+    "Entrepreneurship",
+    "Expository Writing",
+    "Functional English",
+    "Human Resource Management",
+    "ICT and Programming",
+    "ICT and Prompt Engineering",
+    "Information Security",
+    "Introduction to Information and Communication Technology",
+    "Introduction to Machine Learning",
+    "Introduction to Management",
+    "Linear Algebra",
+    "Linear Circuit and Network Analysis",
+    "Machine Learning",
+    "Mobile Application Development",
+    "Multimedia Information Processing",
+    "Multivariable Calculus",
+    "Numerical Computing",
+    "Object Oriented Programming",
+    "Operating Systems",
+    "Organization Behavior and Culture",
+    "Parallel and Distributed Computing",
+    "Pre-Calculus I",
+    "Pre-Calculus II",
+    "Probability and Statistics",
+    "Product Realization Workshop",
+    "Professional Practices",
+    "Programming Fundamentals",
+    "Quantitative Reasoning (I)",
+    "Quantitative Reasoning I",
+    "Software Engineering",
+    "Software Project Management",
+    "Software Testing and Implementation",
+    "Technical and Business Writing",
+    "Theory of Automata",
+    "Understanding of the Holy Quran–I",
+    "Understanding of the Holy Quran–II",
+    "Web Engineering"
+  ],
+  "patterns": {
+    "samples": "(graded|sample|best|average|avg|worst|\\bworse\\b|\\bpoor\\b|\\blow marks?\\b|lowest|highest|maximum|minimum|(\\b|\\d)baw\\b|\\bb a w\\b|checked (paper|cop|quiz|assignment|script)|student cop)",
+    "marks": "(marks|result|grade ?sheet|grading ?sheet|award ?list|score|\\bgrades? (of|for|list)\\b|\\b(quiz|mid|exam|class)( ?\\d)? grades?\\b)",
+    "solution": "(solution|\\bquiz ?0?\\d* q ?a\\b|\\bsolved?\\b|\\bsoln?s?\\b|\\banswers?\\b|answer key|\\bkey\\b)",
+    "question_and_answer_in_one": "(question.*(\\band\\b|\\bwith\\b|solution|answer)|\\bquiz ?0?\\d* (and|&) ?(solutions?|answers?)\\b|\\bq ?(and )?a\\b|\\bwith (the )?(solutions?|answers?|key)\\b)",
+    "not_lecture_material": "(assignment|quiz|mid ?term|\\bmid\\b|final|solution|sample|marks|result|schedule|course plan|outline|objective|outcome|attendance|lab task|project)",
+    "past_papers": "\\b(past|previous|old) (mid ?(terms?|s)? ?|final ?(terms?)? ?|quiz\\w* ?|exam\\w* ?)?(papers?|exams?|quiz\\w*)\\b",
+    "weekly_plan": "(course|weekly|week wise|weekwise|lecture|teaching|lesson|lab|class|semester) ?(plan|schedule|break ?down)",
+    "course_outline": "(\\boutlines?\\b|\\bcourse ?plan\\b|\\bcdf\\b)",
+    "held_in_class": "(held in class|in class|taken manually|manual|physical|on paper|hard ?copy)",
+    "teacher_details": "(instructor|course teacher|lab teacher|lab instructor|teacher'?s? name|teacher name|name ?:)",
+    "counselling": "(counsel|visiting (hours?|timings?|times?)|consult(ation|ing)|office hours?|student hours|meeting hours)",
+    "class_schedule": "(schedule|class times?|lecture time|lab time|timings?|class time|lecture schedule|lab schedule|time ?table)",
+    "teaching_area_incharge": "(area in ?charge|\\btai\\b|cluster head|head (of )?(the )?cluster|teaching area)",
+    "batch_coordinator": "batch (advisor|adviser|coordinator|co ordinator)",
+    "obe_report": "(\\bobe\\b|outcome based|obe report)",
+    "mid_term": "(mid ?terms?|\\bmids?\\b)",
+    "final_term": "(final ?terms?|\\bfinals?\\b)",
+    "sap_result": "\\bsap\\b",
+    "excel_result": "(detailed (excel )?result|excel result|detailed marks)",
+    "outcomes_assessment": "outcomes? assessment",
+    "lab_work": "\\b(tasks?|labtasks?|projects?|assignments?|tests?|activit(y|ies)|assessments?|evaluations?|exercises?|experiments?|practicals?|practices?|home ?works?|class ?works?|lab ?works?|quiz(zes)?|viva|problems?|performance|submissions?|graded)\\b",
+    "not_lab_work": "(solution|sample|marks|result|manual|guideline|rubric|\\bplan\\b|schedule|objective|outcome|contents?\\b|effectiveness|reference|technolog|\\blog\\b|attendance|attd|report)",
+    "best": "best\\b|\\b(highest|maximum|max|top|good|excellent)\\b",
+    "average": "(?<!below )(average|avg)\\b|\\b(medium|moderate)\\b",
+    "worst": "worst\\b|\\bbelow (average|avg)\\b|\\b(worse|lowest|minimum|min|poor|weak|low)\\b",
+    "file_a_theory": "objective",
+    "file_a_lab": "objective",
+    "file_b_theory": "(learning outcome|leaning outcome|\\bclos?( s)?\\b|\\bllos?( s)?\\b)",
+    "file_b_lab": "(learning outcome|leaning outcome|\\bclos?( s)?\\b|\\bllos?( s)?\\b)",
+    "file_c_theory": "(course content|\\bcontents\\b|course ?plan|course ?outline)",
+    "file_c_lab": "(lab content|\\bcontents\\b|lab plan|lab outline)",
+    "file_d_theory": "(course log|weekly (course ?)?plan|lecture plan|lectures? delivered|lectures delievered)",
+    "file_d_lab": "(lab log|weekly (lab ?|course ?)?plan|lectures? delivered|lectures delievered)",
+    "file_e_theory": "(attendance|\\battd)",
+    "file_e_lab": "(attendance|\\battd)",
+    "file_f_theory": "(reference|\\bbook\\b|text ?book)",
+    "file_f_lab": "(lab manual|handout|manual|\\blab notes\\b)",
+    "file_g_theory": "(marks? distribution|grading model|grade evaluation|evaluation criteria|grading criteria)",
+    "file_g_lab": "(reference|\\bbook\\b|sources)",
+    "file_h_theory": "technolog",
+    "file_h_lab": "technolog",
+    "file_i_theory": "(design skill|techniques practi|skills? and techniques|skills techniques)",
+    "file_i_lab": "(design skill|techniques practi|skills? and techniques|skills techniques)",
+    "file_j_theory": "(effectiveness|analysis of course|analysis of lab)",
+    "file_j_lab": "(effectiveness|analysis of lab)"
+  },
+  "file_patterns": {
+    "theory": {
+      "a": "objective|\\baims?\\b",
+      "b": "outcomes?\\b|\\bclos?\\b|\\bclo\\W{0,3}\\d|\\bllo",
+      "c": "contents?\\b|topics?\\b|\\bweek|outline|syllabus|introduction to",
+      "d": "\\bweek\\W*\\d|\\d{1,2}[-/. ](?:\\d{1,2}|[a-z]{3,9})[-/. ,]+(?:20)?\\d{2}|lecture\\W*\\d",
+      "e": "attendance|present|absent",
+      "f": "book|refer|edition|author|https?:|link|publisher|www\\.|\\b[a-z0-9-]+\\.(?:com|org|net|edu)\\b",
+      "g": "(?s)(?=.*(?:\\d\\s*%|marks|weight))(?=.*(?:mid|final))(?=.*(?:quiz|assignment|lab|project|sessional))",
+      "h": "technolog|software|tools?\\b|python|visual studio|compiler|simulator|\\bide\\b|hardware|equipment|breadboard|\\bics?\\b|white ?board|multimedia|projector|flowgorithm",
+      "i": "skills?\\b|techniques?\\b",
+      "j": "effectiveness|emerging development|pertaining to (?:the )?industry|(?s:(?=.*analysis)(?=.*skill))"
+    },
+    "lab": {
+      "f": "manual|experiment|\\blab\\b|\\btask|handout",
+      "g": "book|refer|edition|author|https?:|link|publisher|www\\.|\\b[a-z0-9-]+\\.(?:com|org|net|edu)\\b"
+    }
+  }
+}

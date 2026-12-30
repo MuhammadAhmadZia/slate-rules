@@ -1,0 +1,79 @@
+Needed now,Part,Section,Item,Code
+yes,Lecture,Announcement and course folder,"Teacher's name, email and office",T_teacher
+yes,Lecture,Announcement and course folder,Counselling hours and class schedule,T_counsel
+yes,Lecture,Announcement and course folder,a. Objectives,T_a
+yes,Lecture,Announcement and course folder,b. Learning outcomes,T_b
+yes,Lecture,Announcement and course folder,c. Course contents,T_c
+yes,Lecture,Announcement and course folder,d. Course log,T_d
+no,Lecture,Announcement and course folder,e. Attendance record,T_e
+yes,Lecture,Announcement and course folder,f. Reference material,T_f
+yes,Lecture,Announcement and course folder,g. Marks distribution,T_g
+yes,Lecture,Announcement and course folder,h. Technology involved,T_h
+yes,Lecture,Announcement and course folder,i. Design skills and techniques,T_i
+no,Lecture,Announcement and course folder,j. Analysis of course effectiveness,T_j
+yes,Lecture,Announcement and course folder,Teaching area in-charge (TAI),T_tai
+yes,Lecture,Announcement and course folder,Batch coordinator,T_bc
+no,Lecture,Announcement and course folder,OBE report,T_obe
+yes,Lecture,Assignments,Assignment 1,A1_q
+no,Lecture,Assignments,Assignment 1: solution,A1_s
+yes,Lecture,Assignments,Assignment 1: marks,A1_m
+yes,Lecture,Assignments,Assignment 1: 3 checked samples,A1_g
+yes,Lecture,Assignments,Assignment 2,A2_q
+no,Lecture,Assignments,Assignment 2: solution,A2_s
+yes,Lecture,Assignments,Assignment 2: marks,A2_m
+yes,Lecture,Assignments,Assignment 2: 3 checked samples,A2_g
+yes,Lecture,Assignments,Assignment 3,A3_q
+no,Lecture,Assignments,Assignment 3: solution,A3_s
+yes,Lecture,Assignments,Assignment 3: marks,A3_m
+yes,Lecture,Assignments,Assignment 3: 3 checked samples,A3_g
+yes,Lecture,Assignments,Assignment 4,A4_q
+no,Lecture,Assignments,Assignment 4: solution,A4_s
+yes,Lecture,Assignments,Assignment 4: marks,A4_m
+yes,Lecture,Assignments,Assignment 4: 3 checked samples,A4_g
+yes,Lecture,Quizzes,Quiz 1,Q1_q
+yes,Lecture,Quizzes,Quiz 1: solution,Q1_s
+yes,Lecture,Quizzes,Quiz 1: marks,Q1_m
+yes,Lecture,Quizzes,Quiz 1: 3 checked samples,Q1_g
+yes,Lecture,Quizzes,Quiz 2,Q2_q
+yes,Lecture,Quizzes,Quiz 2: solution,Q2_s
+yes,Lecture,Quizzes,Quiz 2: marks,Q2_m
+yes,Lecture,Quizzes,Quiz 2: 3 checked samples,Q2_g
+yes,Lecture,Quizzes,Quiz 3,Q3_q
+yes,Lecture,Quizzes,Quiz 3: solution,Q3_s
+yes,Lecture,Quizzes,Quiz 3: marks,Q3_m
+yes,Lecture,Quizzes,Quiz 3: 3 checked samples,Q3_g
+yes,Lecture,Quizzes,Quiz 4,Q4_q
+yes,Lecture,Quizzes,Quiz 4: solution,Q4_s
+yes,Lecture,Quizzes,Quiz 4: marks,Q4_m
+yes,Lecture,Quizzes,Quiz 4: 3 checked samples,Q4_g
+yes,Lecture,Lecture material,Lecture material for every week,LEC
+yes,Lecture,Exams and results,Mid-term question paper,MID_p
+yes,Lecture,Exams and results,Mid-term solution,MID_s
+yes,Lecture,Exams and results,Mid-term: 3 checked samples,MID_g
+no,Lecture,Exams and results,Final term question paper,FIN_p
+no,Lecture,Exams and results,Final term solution,FIN_s
+no,Lecture,Exams and results,Final term: 3 checked samples,FIN_g
+no,Lecture,Exams and results,SAP result,SAP
+no,Lecture,Exams and results,Detailed Excel result,XLS
+no,Lecture,Exams and results,Outcomes assessment,OUT
+yes,Lecture,File names,Clear file names,T_nom
+yes,Lab,Announcement and course folder,"Teacher's name, email and office",L_teacher
+yes,Lab,Announcement and course folder,Counselling hours and class schedule,L_counsel
+yes,Lab,Announcement and course folder,a. Lab objectives,L_a
+yes,Lab,Announcement and course folder,b. Lab learning outcomes,L_b
+yes,Lab,Announcement and course folder,c. Lab contents,L_c
+yes,Lab,Announcement and course folder,d. Lab log,L_d
+no,Lab,Announcement and course folder,e. Lab attendance record,L_e
+yes,Lab,Announcement and course folder,f. Lab manual,L_f
+yes,Lab,Announcement and course folder,g. Lab reference material,L_g
+yes,Lab,Announcement and course folder,h. Lab technology involved,L_h
+yes,Lab,Announcement and course folder,i. Lab design skills and techniques,L_i
+no,Lab,Announcement and course folder,j. Analysis of lab effectiveness,L_j
+yes,Lab,Announcement and course folder,Teaching area in-charge (TAI),L_tai
+yes,Lab,Announcement and course folder,Batch coordinator,L_bc
+no,Lab,Announcement and course folder,OBE report,L_obe
+yes,Lab,Lab tasks,Lab task before the mid-term,LT1_q
+no,Lab,Lab tasks,Solution of the lab task before the mid-term,LT1_s
+yes,Lab,Lab tasks,Lab task after the mid-term,LT2_q
+no,Lab,Lab tasks,Solution of the lab task after the mid-term,LT2_s
+yes,Lab,File names,Clear file names,L_nom
