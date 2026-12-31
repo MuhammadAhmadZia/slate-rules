@@ -67,7 +67,7 @@ Date,Title,Message,Link,Last day
 | `latest_version` | After you publish a new version of the extension, write its number here. Teachers with an older one are told to download it |
 | `download` | The page with the download button |
 | `whats_new` | One sentence about the new version |
-| `records` | `on`: a short record of each check and upload goes to the monitoring team, and the panel tells teachers so. `off`: nothing is sent |
+| `records` | `on`: a short record of each check and upload goes to the monitoring team, and the panel tells teachers so. `off`: nothing is sent. A record is a hint and not proof: a skilled person could send a false one |
 
 ## 4. Banners: `banners.json`
 
