@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "latest_version": "1.0.0",
+  "latest_version": "1.0.1",
   "download": "https://muhammadahmadzia.github.io/slate-folder-assistant/",
-  "whats_new": "",
+  "whats_new": "If check results are ever shared with the monitoring team, they are now sent in scrambled form.",
   "records": "off"
 }
