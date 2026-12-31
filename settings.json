@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "latest_version": "1.1.0",
+  "latest_version": "1.1.1",
   "download": "https://muhammadahmadzia.github.io/slate-folder-assistant/",
-  "whats_new": "One button, Fix all: corrects every name, hides exam papers and adds announcement text.",
+  "whats_new": "You decide whether students can see question papers and solutions. Checked papers of students stay hidden.",
   "records": "off"
 }

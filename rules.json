@@ -1,6 +1,6 @@
 {
   "format": 7,
-  "version": "2026-12-31.2",
+  "version": "2026-12-31.3",
   "about": "Checking rules of the Slate Folder Assistant, Department of CS & IT. The names and what is needed are in slate-list.csv. Never write keys, passwords or people's names here. HOW-TO.md explains every part.",
   "notice": "",
   "semester": {
@@ -166,11 +166,11 @@
     },
     "mid_paper": {
       "title": "Mid-term question paper",
-      "fix": "Upload the question paper in the mid-term folder and keep it hidden from students."
+      "fix": "Upload the question paper in the mid-term folder."
     },
     "mid_solution": {
       "title": "Mid-term solution",
-      "fix": "Upload the solution in the mid-term folder and keep it hidden from students."
+      "fix": "Upload the solution in the mid-term folder."
     },
     "mid_samples": {
       "title": "Mid-term: 3 checked samples",
@@ -178,11 +178,11 @@
     },
     "final_paper": {
       "title": "Final term question paper",
-      "fix": "Upload the question paper in the final term folder and keep it hidden from students."
+      "fix": "Upload the question paper in the final term folder."
     },
     "final_solution": {
       "title": "Final term solution",
-      "fix": "Upload the solution in the final term folder and keep it hidden from students."
+      "fix": "Upload the solution in the final term folder."
     },
     "final_samples": {
       "title": "Final term: 3 checked samples",
