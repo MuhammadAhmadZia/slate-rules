@@ -1,7 +1,7 @@
 {
   "format": 1,
-  "latest_version": "1.1.1",
+  "latest_version": "1.1.2",
   "download": "https://muhammadahmadzia.github.io/slate-folder-assistant/",
-  "whats_new": "You decide whether students can see question papers and solutions. Checked papers of students stay hidden.",
+  "whats_new": "Fixes wrong names when Slate's Edit mode is on. Until you update, keep Edit mode off.",
   "records": "off"
 }
