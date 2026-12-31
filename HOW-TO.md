@@ -22,7 +22,7 @@ Every line is one item.
 | Item | The title teachers see |
 | Official name | The name from the guidelines, with words in square brackets |
 | Also accepted | Other names that are fine too, with a `\|` between them. A `*` in front means that other words may come before |
-| Week | Where new files go: `9`, `17`, `top`, `last` |
+| Week | The week for a new mid-term or final folder (lines `MID_p` and `FIN_p`). On the other lines it is for your information |
 | Hidden from students | `yes` or `no`. This column is for your information |
 | Code | **Never change this column, and never delete a line** |
 
@@ -40,6 +40,11 @@ Every line is one item.
 
 **Example.** To change the name of the final paper, find the line with the code `FIN_p` and change
 `Copy of Final-term paper_ [Subject name]_ [Batch]` to the new wording. From then on the extension finds every other name wrong and offers the new one.
+
+**Two things to know when you change a name**
+
+- Old names become wrong at once. To still accept them, put the old wording under "Also accepted".
+- A completely new word (such as Sessional in place of Mid-term) must also be added in `rules.json` under `also_accept`, for example `"mid_term": ["sessional"]`. Without this the item shows as missing.
 
 Capitals, spaces, dots and underscores do not matter in the check. The words, numbers and dates do. The short form of a course (OOP, DLD) is accepted.
 
